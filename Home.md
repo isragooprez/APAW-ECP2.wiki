@@ -7,5 +7,7 @@
 Eclipse 
 Sonar
 Travis
+### Diagrama de entidades
+![Diagrama de Entidades](https://ibb.co/my0igG)
 
 
