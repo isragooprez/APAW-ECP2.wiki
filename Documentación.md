@@ -13,15 +13,14 @@
 | 3     |      GET         |       |
 
 
-### Crear un nuevo articulo POST /themes
+### Obtener un articulo GET /article/{id}
 
 > Admite varias veces el mismo articulo, pero no llamadas sin articulo o con articulo vacío.
 
-> Ejemplo: POST /artículos {id}
+> Ejemplo: GET/articles/5
 
-
-| 	Entrada	|	Respuesta	|	Respuesta sin tema	|
-| 	-----	|	:-------------:	|	-----:	|
-| 	themeName: String Nombre del tema	|	CREATED (201)	|	{"error"="ThemeFieldInvalidException"}	|
-
+| 	Entrada	|	Respuesta	|	Respuesta si id no existe , id no entero
+| 	-----	|	:-------------:	|	-----:
+| 		|	ok(200) 	|	BAD_REQUEST(400) {"error":"ArticleNotFoundExeption"}
+| 		|	{"id":5, "name": "UPM"}	|	 {"error":"Request InvalidExeption"}
 
