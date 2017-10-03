@@ -8,6 +8,6 @@ Eclipse
 Sonar
 Travis
 ### Diagrama de entidades
-![Diagrama de Entidades](https://ibb.co/my0igG)
+![Entidades](https://github.com/isragooprez/APAW-ECP2/blob/develop/docs/ECP-article-provider.png)
 
 
