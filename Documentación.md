@@ -6,7 +6,7 @@
 ## Recursos
 
 ### Crear un Provider POST /providers
-> Permite crear un autor
+> Permite crear un Provider 
 > Ejemplo: POST /Provider {Eugenio Espejo}
 
 | 	Entrada	|	Respuesta	|	Respuesta si id no existe , id no entero
@@ -30,4 +30,29 @@
 | 	-----	|	:-------------:	|	
 | 		|	OK (200) [{"comapany":"UPM","adress":"Vallecas"},{"comapany":"CNN","adress":"Balboa"}]	|
 
+
+### Lista Provider GET /articles
+> Permite obtener una lista de articulos Ejemplo: GET/articles
+> Ejemplo: GET/articles
+
+| 	Entrada	|	Respuesta	|	
+| 	-----	|	:-------------:	|	
+| 		|	OK (200) [{"reference":"Article1","stock":"100"},{"reference":"Article2","stock":"30"}]	|
+
+### Obtener un Provider GET /articles/{id}
+> Permite obtener un article por su id
+> Ejemplo: GET/articles/1
+
+| 	Entrada	|	Respuesta	|	Respuesta si id no existe , id no entero
+| 	-----	|	:-------------:	|	-----:
+| 		|	 OK (200) {"id":1,"reference":"Article1"}	|	BAD_REQUEST(400)  {"error"="ArticleIdNotFoundException"} {"error":"RequestInvalidException"}
+
+
+### Crear un Provider POST /articles
+> Permite crear un article
+> Ejemplo: POST /articles {Article1}
+
+| 	Entrada	|	Respuesta	|	Respuesta si id no existe , id no entero
+| 	-----	|	:-------------:	|	-----:
+| 	reference: String stock:long |	CREATED (201) 	|	BAD_REQUEST(400) {"error":"RequestInvalidException"}{"error"="ProviderIdNotFoundException"}  {"error"="ArticleFieldInvalidException"} {"error"="ArticleFieldInvalidException"}
 
